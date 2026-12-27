@@ -7,6 +7,16 @@
 Fullscreen classic Minesweeper on a 3D grass field. Web, Windows (Tauri 2), Android (Capacitor).
 No accounts, leaderboard, backend, remote score storage, or iOS project.
 
+
+## First game and local development path
+
+1. Start the Web app from the documented pnpm development command and open the printed local URL. Select Beginner (9×9, 10 mines).
+2. Reveal an initial cell; its neighbors are protected and the timer starts. Flag confirmed mines with right-click or long press; on phones use the Reveal/Flag toggle if long press is inconvenient. Click a revealed number only when its neighboring flags match the count.
+3. Restart if you hit a mine. Clear the safe cells to complete the game and check the resulting entry in local Scores. Reloading begins a new game; settings and completed records stay on the device.
+4. Try Settings to lower graphics quality, disable optional motion/sound or change language. Use Recenter when the board is off-screen. For development, confirm Web gameplay first, then produce the Windows or Android wrapper with the separate native build instructions.
+
+**Troubleshooting:** if rendering is slow, use the quality controls and a WebGL-capable browser; browser tilt requires a supported sensor and secure HTTPS/localhost context. First offline use needs a complete service-worker cache installation before disconnecting; a running development server alone does not prove offline installation.
+
 ## Play
 
 - Beginner: 9×9, 10 mines. Intermediate: 16×16, 40 mines. Expert: 30×16, 99 mines (16×30 on phones).
