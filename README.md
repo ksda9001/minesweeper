@@ -1,5 +1,9 @@
 # 草地扫雷 / Realistic Minesweeper
 
+[简体中文](README.zh-CN.md)
+
+**Quick navigation:** [Play](#play) · [Development](#develop) · [Architecture](#packages) · [Offline deployment](#offline--cloudflare) · [Windows](#windows) · [Android](#android) · [Validation](#validation-boundary)
+
 Fullscreen classic Minesweeper on a 3D grass field. Web, Windows (Tauri 2), Android (Capacitor).
 No accounts, leaderboard, backend, remote score storage, or iOS project.
 
